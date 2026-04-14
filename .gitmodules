@@ -10,3 +10,6 @@
 [submodule "vendor/pubkey_creater"]
 	path = vendor/pubkey_creater
 	url = https://github.com/adacotech/pubkey_creater.git
+[submodule "vendor/adi-edge-pre"]
+	path = vendor/adi-edge-pre
+	url = https://github.com/adacotech/adi-edge-pre.git
