@@ -1,0 +1,12 @@
+[submodule "vendor/ada-archiver"]
+	path = vendor/ada-archiver
+	url = https://github.com/adacotech/ada-archiver.git
+[submodule "vendor/dongle-handler"]
+	path = vendor/dongle-handler
+	url = https://github.com/adacotech/dongle-handler.git
+[submodule "vendor/mint"]
+	path = vendor/mint
+	url = https://github.com/adacotech/mint.git
+[submodule "vendor/pubkey_creater"]
+	path = vendor/pubkey_creater
+	url = https://github.com/adacotech/pubkey_creater.git
